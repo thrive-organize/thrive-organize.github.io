@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thrive</title>
+<meta name="description" content="Thrive, tu agenda digital para organizar tareas, hábitos y estudios.">
+<meta property="og:site_name" content="Thrive">
+<link rel="icon" type="image/png" sizes="192x192" href="/Thrive/icon-192.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Thrive",
+  "alternateName": "Thrive Organize",
+  "url": "https://thrive-organize.github.io/"
+}
+</script>
+<style>
+body {
+  background: #f7f8f4;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 80px 20px;
+  color: #284d40;
+}
+img { width: 100px; border-radius: 24px; }
+a {
+  display: inline-block;
+  background: #284d40;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 24px;
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+<img src="/Thrive/icon-192.png" alt="Logo de Thrive">
+<h1>Thrive</h1>
+<p>Organizá tu día y alcanzá tus objetivos.</p>
+<a href="/Thrive/">Abrir Thrive</a>
+</body>
+</html>
